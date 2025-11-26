@@ -1,0 +1,6 @@
+grpcio
+grpcio-tools
+protobuf
+fastavro
+requests
+python-dotenv

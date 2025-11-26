@@ -1,0 +1,18 @@
+{
+  "LastModifiedDate": "2025-11-05T18:19:26.000Z",
+  "Test_Account_Color__c": "_IM1_/img/samples/flag_green111.gif_IM2_Greater Than 20 Days_IM3_",
+  "Name": "rajAAAay",
+  "Amount__c": 100,
+  "ChangeEventHeader": {
+    "commitNumber": 1658335217896,
+    "commitUser": "0055g00000CcctGAAR",
+    "sequenceNumber": 1,
+    "entityName": "Account",
+    "changeType": "UPDATE",
+    "changedFields": ["Name", "LastModifiedDate"],
+    "changeOrigin": "com/salesforce/api/soap/65.0;client=SfdcInternalAPI/",
+    "transactionKey": "0001d7b6-ec4b-bae6-b2e2-26621cdf23af",
+    "commitTimestamp": 1762366766000,
+    "recordIds": ["0015g00000P5tEdAAJ"]
+  }
+}
